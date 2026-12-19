@@ -1,0 +1,424 @@
+#EXTM3U x-tvg-url="https://sflex.fun/content-jiotvplus.media.jio/metadata/v2/livechannels/epg.xml.gz"
+
+#EXTINF:-1 tvg-id="2761" tvg-name="Zee Anmol Cinema 2" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeAnmolCinema2.png" group-title="Movies",Zee Anmol Cinema 2
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeAnmolCinema2_MOB/Fallback/index.m3u8?__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+
+#EXTINF:-1 tvg-id="504" tvg-name="Zee News" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_News.png" group-title="News",Zee News
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b04d0b4e698853a989c19f10373ee6b6:e7a6c40e5562690a373eb584e6360f18,35b4832e9ae055f39183eb522e5a9e6d:60e10ce14f2d20e2f2ace013b0739319
+https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_News_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="572" tvg-name="Zee UP UK" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Living_Foodz.png" group-title="News",Zee UP UK
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4cf785fe4256516d9bc04d9b6f6254b0:6a289ef9d0b4702a386f10f531fab10c,733ce5d1bc475b32afd9b44136a8f4f8:d2bcb87c7228296f9a0acf5c39e06b69
+https://jiotvmblive.cdn.jio.com/bpk-tv/Living_Foodz_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="652" tvg-name="Zee Bharat" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_SANGAM.png" group-title="News",Zee Bharat
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6f7f15af74de54119110e7607f5a2478:d268a7d3b2c4e59d7335d7ec2e66f489,2873e181b0ef544596529db45c9df37c:dd9bf1c6cbc6be65d8ab0b638594bf35
+https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_SANGAM_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="658" tvg-name="Zee MP Chattisgarh" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_News_MP_Chattisgarh.png" group-title="News",Zee MP Chattisgarh
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ad470c989ab154aaa79457cad64e608f:3a0af5ca31d3e09abd433493d43d991a,d21b9410a7b659039dbaeda8b893dee1:78e73d3cbed54f870dd3d93763c8bbd0
+https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_News_MP_Chattisgarh_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="659" tvg-name="Zee Rajasthan" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Rajasthan.png" group-title="News",Zee Rajasthan
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d262f50c9e725ddf9dcff1e130d5dfb3:988c41589e881b7ace8eb569e2a85f31,1044f96d34235c0e9eab7807df673b22:faefb951da3d4a928af2770f09055b57
+https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_Rajasthan_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="724" tvg-name="Zee Delhi NCR Haryana" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Kalinga.png" group-title="News",Zee Delhi NCR Haryana
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e964a5f7d7ea5203b63e9d062eca94ef:60d88c42a48e5530c190f2712c4724d8,c0bba9a0ede65c3b9e2e4b63526213e1:61ed71fd18d9a614186e84135c947c10
+https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_Kalinga_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="657" tvg-name="Zee Business" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Business.png" group-title="Business News",Zee Business
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3ca06adbad2756fa9eacbaff1a1ca5e0:afdc5420e1fa179400b31c63aedb5122,fd81d5fe3bf85ab58f4ca12c25213c71:1d3242db8ae6ee8eed04c1ecaa2920ad
+https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_Business_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="494" tvg-name="AL Jazeera" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/AL_Jazeera.png" group-title="English",AL Jazeera
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=845f676f41b95822aae4806d870ee75f:216c594880181a48425104b0f552833a,d38b399c0053501b8340a39ecbc6837e:1edfc8e6e600de52314e32c3f39229ef
+https://jiotvmblive.cdn.jio.com/bpk-tv/AL_Jazeera_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="442" tvg-name="Zee 24 Taas" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_24_Taas.png" group-title="Marathi",Zee 24 Taas
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=21fbfbb209d65644807741ca7b263594:9123d642ea917224f93ac9478af8e6d7,7538d06c33255c8e98af44a8783b0c0a:cc769838ac90499dcbba882e886922e5
+https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_24_Taas_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="3031" tvg-name="Zee Telugu News" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Telugu_News.png" group-title="Telugu",Zee Telugu News
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a6017065c00659f58327a6d99d3415f7:7a35b9ab8d736aaa99cb168485330979
+https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_Telugu_News_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="929" tvg-name="Zee 24 Kalak" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_24_Kalak.png" group-title="Gujarati",Zee 24 Kalak
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=79a743e7328258d784e1d025d44ddd05:f6d1caaf11d9d2a63c8c0e2f770f0faf,ec8436db119751f28d2e66e1ccc95e3f:df755ba8104d10b4053945aaa7b59cdb
+https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_24_Kalak_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="464" tvg-name="Zee 24 Ghanta" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/24_Ghanta_TV.png" group-title="Bengali",Zee 24 Ghanta
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=54fa84cf9d1e535ab73968db11d968d6:d296c585eb808dd2830b00d331d0f5d8,dae3dc44df4e5ccfb4bd36a1b483c793:82660ae1ac772b220174976942a8c52a
+https://jiotvmblive.cdn.jio.com/bpk-tv/24_Ghanta_TV_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="3476" tvg-name="Zee Bangla Sonar" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeBanglaSonar.png" group-title="Bengali",Zee Bangla Sonar
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1cbfa13f6c3e569c9b7d36a24f7f1340:d5de7b46f42ee0c83783672234f6268f,24c8d71167a45619a2f8a3a8026dad2a:e5fd4b2b3d25ba760167e3b13fc86640
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeBanglaSonar_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="689" tvg-name="Zee Kannada" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeKannada.png" group-title="Kannada",Zee Kannada
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8e3654e381e254b4bfd27d1a306582e5:e526b95e70ce4570070f2c93987480ad,e6d1d23bff9755eb9885017d4feb81f9:0582e60da3189cdba260671b39852a6a,8e64f4ef258751bcaf2453dde5c09f76:42136888dc98ca651b475fca6d6e6f89,927f1ee540d65cc5b495e71da5c4157d:e5295306e02856fd109f65682bb74733,03f288791fa85961bf84d055a21a4885:b8894b72c8eaa9bdbb0553b276f0c71c
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeekannada/default/manifest.mpd
+
+#EXTINF:-1 tvg-id="2742" tvg-name="Zee Kannada News" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Kannada_News.png" group-title="Kannada",Zee Kannada News
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=735513c63bec5b67b8ef8610570280f9:d56fb3f5a35944ec8ca91b6efa871d2f,db09335e9a175de4bb426104cd774cf4:c0e9ed057e318e3ba0d346457aa90a9a
+https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_Kannada_News_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="654" tvg-name="Zee Punjab Haryana HP" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Punjabi_HP_Haryana.png" group-title="Punjabi",Zee Punjab Haryana HP
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4c341ba715c3516cbf0613738c3de6ef:a48fa15592c8867fa6d8a5b3f1cabcd1,49374b1f62a855258b46b70b49d55e1a:4cd10001653e1e968490f13cf46719df
+https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_Punjabi_HP_Haryana_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="1252" tvg-name="Tehzeeb TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/TEHZEEB_TV.png" group-title="Urdu",Tehzeeb TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4b0205f8e0885c06a2d77832bb634c31:5df380f5f805e9657b9943c4cfdb9483,b9f73587938a54f6b7b3d3486adf1dcf:0ffc056874050a36418f56171614e073
+https://jiotvmblive.cdn.jio.com/bpk-tv/Tehzeeb_TV_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="661" tvg-name="Zee Bihar Jharkhand" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Purvaiya.png" group-title="Bhojpuri",Zee Bihar Jharkhand
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3f67e7549129547c98133e77c4cda27b:f4a014faf26c0b8e661a339079cb2f22,5683abea3fff5c33ad98e1e721c9ce80:7f16477116dea8aabd8250f2ff26983f
+https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_Purvaiya_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="153" tvg-name="Zee Talkies" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeTalkies.png" group-title="Marathi",Zee Talkies
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeTalkies_MOB/Fallback/index.m3u8?__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+
+#EXTINF:-1 tvg-id="165" tvg-name="Zee Cinema HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeCinemaHD.png" group-title="Movies",Zee Cinema HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=36eb85eabd1a59e7ae5816bbf6185470:a839c410daa701ef55dd390ed48aae0a,6b8adbfcecc15807a14bfc6b655f619d:fbf32eab343713cd10c24069527176ea
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeCinemaHD_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="413" tvg-name="Zee Cinemalu" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeCinemalu.png" group-title="Telugu",Zee Cinemalu
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d6d64c8e28a65a4cb2a6d230b3bf9a8a:f861f86bdde03e3ff2937e0c8b549384,259ec7af1e9550fc84ba6328bd1307b1:9ccfd96bf644b977891cb68141ae3122
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeCinemalu_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="414" tvg-name="Zee Yuva" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeYuva.png" group-title="Marathi",Zee Yuva
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=faf874cf135c5da39ea82897f401c60a:9aa93c63f9b2c11d778ca9e49c384fb5,38fbe3335aab529190a4b5aa3ab84d48:38f2570a2a7db6f308a8e0ff13db8b99
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeYuva_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="445" tvg-name="Zee Marathi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeMarathi.png" group-title="Marathi",Zee Marathi
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a94d7eef4f485b4582df42bb96764392:5c3fc11791e2c92638c9be6fc4c379b3,96a0398a9fc059ff85a995924aac07d0:3fcb593b8d1f1b5e743aa006dd6ddb59
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeMarathi_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="484" tvg-name="Zee Cinema" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeCinema.png" group-title="Movies",Zee Cinema
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeCinema_MOB/Fallback/index.m3u8?__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+
+#EXTINF:-1 tvg-id="487" tvg-name="Zee Bollywood" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeBollywood.png" group-title="Movies",Zee Bollywood
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeBollywood_MOB/Fallback/index.m3u8?__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+
+#EXTINF:-1 tvg-id="488" tvg-name="Zee Action" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeAction.png" group-title="Movies",Zee Action
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeAction_MOB/Fallback/index.m3u8?__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+
+#EXTINF:-1 tvg-id="625" tvg-name="Zee Bangla" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeBangla.png" group-title="Bengali",Zee Bangla
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3ab69ae0246c5327a0bd0cacf2997c1f:818b8a902ffc605cd06433edf3cb0517,2224c1f1f9e9578289e7d0bf986b0577:a4465c11ba75d18e72f885fcda66e12f
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeBangla_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="628" tvg-name="Zee Tamil" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeTamil.png" group-title="Tamil",Zee Tamil
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1252a40d4ac0591dbcf9ef4de6ceecbe:be7ee33ef5142f55475ab7bb0ab407ef,bbb903e6cd45569aa6dd87d5e6cf4cba:6be454f87df7e2bdf4f2e65a3addc2c2
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeTamil_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="638" tvg-name="Zee Telugu" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeTelugu.png" group-title="Telugu",Zee Telugu
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeTelugu_MOB/Fallback/index.m3u8?__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+
+#EXTINF:-1 tvg-id="722" tvg-name="Zee Sarthak" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeSarthak.png" group-title="Odia",Zee Sarthak
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4c02b1f8d0445b669942484d4411da87:419f088b9502631fd53e164d0cc9d39e,27080cc65e8b59f2914e151a824759b5:e9573d36c008881a55adac8cb12eef5b
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeSarthak_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="1351" tvg-name="Zee TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeTV.png" group-title="Entertainment",Zee TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeTV_MOB/Fallback/index.m3u8?__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+
+#EXTINF:-1 tvg-id="1354" tvg-name="Zee Telugu HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeTeluguHD.png" group-title="Telugu",Zee Telugu HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeTeluguHD_MOB/Fallback/index.m3u8?__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+
+#EXTINF:-1 tvg-id="1356" tvg-name="Zee Tamil HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeTamilHD.png" group-title="Tamil",Zee Tamil HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeTamilHD_MOB/Fallback/index.m3u8?__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+
+#EXTINF:-1 tvg-id="1358" tvg-name="Zee Talkies HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeTalkiesHD.png" group-title="Marathi",Zee Talkies HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=95f366a457d95144b79a683e4e38c777:385e54b66a3dd24ea33d9e1e23818d7c,80f6797052fd58b898062ae0d3211f80:20021b4f8f25395440995262ef7e2fe7
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeTalkiesHD_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="1360" tvg-name="Zee Marathi HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeMarathiHD.png" group-title="Marathi",Zee Marathi HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8b4cf1c7325a581aae0bffe1a6a038e8:12c4f8d06710ac635ea09c6520d47a1f,a27e8a0a370f5e0186a3456f1572a479:39286bb5953344776fe829ea07431569
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeMarathiHD_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="1362" tvg-name="Zee Kannada HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeKannadaHD.png" group-title="Kannada",Zee Kannada HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeKannadaHD_MOB/Fallback/index.m3u8?__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+
+#EXTINF:-1 tvg-id="1363" tvg-name="Zee Cinemalu HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeCinemaluHD.png" group-title="Telugu",Zee Cinemalu HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeCinemaluHD_MOB/Fallback/index.m3u8?__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+
+#EXTINF:-1 tvg-id="1641" tvg-name="Zee Keralam HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeKeralamHD.png" group-title="Malayalam",Zee Keralam HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeKeralamHD_MOB/Fallback/index.m3u8?__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+
+#EXTINF:-1 tvg-id="1691" tvg-name="Zee Classic" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeClassicSD.png" group-title="Movies",Zee Classic
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5e6f5025c40f52fc829fe99fa39fb8da:cce8caa65d3dc0aadf5427666d5660a4,f074353a01af592b8a6aa38bc9da0486:acd3844d324616c8a3b14758fb0275bf
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeClassicSD_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="1745" tvg-name="Zee Biskope" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeBiskope.png" group-title="Bhojpuri",Zee Biskope
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1cea6a7dd9b95c06972c58e7ac637d73:091f895c39f416377a666368cb708276,fbbc297a816a50ebb08d5b889ac75706:7206ff6084cc285cb6bc3270c972c194
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeBiskope_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="1746" tvg-name="Zee Power HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeePowerHD.png" group-title="Kannada",Zee Power HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeePowerHD_MOB/Fallback/index.m3u8?__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+
+#EXTINF:-1 tvg-id="1751" tvg-name="Zee Punjabi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeePunjabi.png" group-title="Punjabi",Zee Punjabi
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeePunjabi_MOB/Fallback/index.m3u8?__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+
+#EXTINF:-1 tvg-id="1977" tvg-name="Zee Bangla HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeBanglaHD.png" group-title="Bengali",Zee Bangla HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeBanglaHD_MOB/Fallback/index.m3u8?__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+
+#EXTINF:-1 tvg-id="2757" tvg-name="Zee Zest HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeZestHD.png" group-title="English",Zee Zest HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a8dbbddf780056e89642cff1f372b368:89fa9303e8e3cd5f11737560987a9985,7c04d1046e315c10a82099747aa7b7e4:8f56fffc27f0ead88580e4dfb528d30f
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeZestHD_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="3051" tvg-name="Zee Thirai HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeThiraiHD.png" group-title="Tamil",Zee Thirai HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeThiraiHD_MOB/Fallback/index.m3u8?__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+
+#EXTINF:-1 tvg-id="415" tvg-name="Zee Anmol Cinema" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeAnmolCinema.png" group-title="Movies",Zee Anmol Cinema
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeAnmolCinema_MOB/Fallback/index.m3u8?__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+
+#EXTINF:-1 tvg-id="167" tvg-name="Zee TV HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeTVHD.png" group-title="Entertainment",Zee TV HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=74bc2ffdda0558518079fb514f867210:a3a6004b1d070f9e612c4fef11065a75,7ad770a955cb540ea847f7586b2c49fa:798d0d6955a42c23acc2da46086a76ff
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeTVHD_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="685" tvg-name="Zee Bangla Cinema" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Bangla_Cinema.png" group-title="Movies",Zee Bangla Cinema
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeBanglaSonar_MOB/Fallback/index.m3u8?__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+
+#EXTINF:-1 tvg-id="2948" tvg-name="Zee Zest HD" tvg-logo="https://img.media.jio.com/tvpimages/87/13/301612_1769501848614_l_medium.jpg" group-title="Lifestyle",Zee Zest HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+https://jiotvmblive.cdn.jio.com/bpk-tv/ZeeZestHD_MOB/Fallback/index.m3u8?__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+
+#EXTINF:-1 tvg-id="185" tvg-name="And Pictures HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/AndPicturesHD.png" group-title="Movies",And Pictures HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=eae54e4e76225f4a8f88138706fcd82f:98671d70ccf88ef364ef7ae54984166b,928c35a025435639b9e56172ddbe68cd:2c481f1e011fae95af03bc5256558c6b
+https://jiotvmblive.cdn.jio.com/bpk-tv/AndPicturesHD_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="1839" tvg-name="And Pictures" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/AndPictures.png" group-title="Movies",And Pictures
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+https://jiotvmblive.cdn.jio.com/bpk-tv/AndPictures_MOB/Fallback/index.m3u8?__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+
+#EXTINF:-1 tvg-id="472" tvg-name="And TV HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/AndTVHD.png" group-title="Entertainment",And TV HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=15082b60793457899609353e33b9fa8a:f5dc4b89ce8d8f1dab1a3d86ec697054,5b94faae8f2a521db45c90e2f4f53117:a5e613f5074f2926cd2d4ec2fb5521d1
+https://jiotvmblive.cdn.jio.com/bpk-tv/AndTVHD_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="1668" tvg-name="And Xplor HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/AndXploreHD.png" group-title="Movies",And Xplor HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+https://jiotvmblive.cdn.jio.com/bpk-tv/AndXploreHD_MOB/Fallback/index.m3u8?__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+
+#EXTINF:-1 tvg-id="412" tvg-name="Wion" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Wion.png" group-title="English",Wion
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1797622135~exp=1797708535~acl=/*~hmac=5ebf7e5cb941b292b7eb421fabbee3862111cb8534a95f3369db8264aebab63b
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5a927cff2f4f57f0b587bf747f2408fc:9b130e039bcac66ce773c271e445b9d0,bce5754d1b335b55a10974d761d6657f:58f505ae9c4d953b8d8d57bde5b816f2
+https://jiotvmblive.cdn.jio.com/bpk-tv/Wion_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-id="442" tvg-name="Zee 24 Taas" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_24_Taas.png" group-title="Marathi",Zee 24 Taas
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d7333200484559e8953e830aa6ed10cf:2bd07c70bff76713485e28e2ba22eb4e
+#EXTVLCOPT:http-user-agent=JioTVPlus/2.8.4_2076/PlugX(PlugX;JioSTB) JioTvPlus-AndroidTv
+#KODIPROP:inputstream.adaptive.stream_headers=Cookie=__hdnea__=st=1792330629~exp=1792352229~acl=/*~hmac=ae729588a3bd4da17c96ed6bf7a6314fb155b5ceabf443574ed3511f5a4a4da5&User-Agent=JioTVPlus/2.8.4_2076/PlugX(PlugX;JioSTB) JioTvPlus-AndroidTv
+#EXTHTTP:{"cookie":"__hdnea__=st=1792330629~exp=1792352229~acl=/*~hmac=ae729588a3bd4da17c96ed6bf7a6314fb155b5ceabf443574ed3511f5a4a4da5"}
+https://jiotvmblive.cdn.jio.com/bpk-tv/Zee_24_Taas_MOB/WDVLive/index.mpd
+
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/Zee_Dil_Se.png",Zee Dil Se
+https://amg00862-amg00862c6-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c6-amgplt0173/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/zeelg/LG%20logo%20artwork/400x200/zcomedynation.png",Zee Comedy Nation
+https://amg00862-amg00862c5-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c5-amgplt0173/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/zeelg/LG%20logo%20artwork/400x200/zhornights.png",Zee Horror Nights
+https://amg00862-amg00862c7-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c7-amgplt0173/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/zeelg/LG%20logo%20artwork/400x200/zsouthflix.png",Zee South Flix
+https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/zeelg/LG%20logo%20artwork/400x200/zcinecla.png",Zee Cine Classic
+https://amg00862-amg00862c8-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c8-amgplt0173/playlist.m3u8
